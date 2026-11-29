@@ -1,0 +1,2 @@
+'OMA.BinaryWitness.family_squarefree_order_away' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.BinaryWitness.family_binary_root_count_away' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,14 @@
+{
+  "pr": 78835,
+  "head": "1537a73ea1027fa41dcbd060f9b64df7df3c36ca",
+  "pr_merged": true,
+  "future_submission_file": "proofs/Erdos1052.erdos_1052.R1.H2.R1.H2.R1.H1.R1.H1.R3.H1.R1.H2.R1.H1.lean",
+  "prerequisite": "reductions/Erdos1052.erdos_1052.R1.H2.R1.H2.R1.H1.R1.H1.R3.H1.R1.H2.R1.lean",
+  "required_module": "OMAReductions.R_Erdos1052_erdos_1052_R1_H2_R1_H2_R1_H1_R1_H1_R3_H1_R1_H2_R1",
+  "required_module_compiled": false,
+  "proof_sha256": "4aef4b587f304d814bf5b631274ab329829fd4113975f37a244f51646ae006c6",
+  "audit": "H1-kernel-audit.log",
+  "merged_commit": "98ac7c6fb36e21a315800ee5d5c11c06a2f2f6ee",
+  "upstream_base": "641b242f428739ba7a79fcbdfff3cae4efbaca37",
+  "signed_head": "cac90b2bd1833d39e12bdd57648fc426da699a2b"
+}

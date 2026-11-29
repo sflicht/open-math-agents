@@ -1,0 +1,13 @@
+/tmp/oma_r2_full_kernel.lean:342:2: warning: Try `simp at hs` instead of `simpa using hs`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+/tmp/oma_r2_full_kernel.lean:361:55: warning: exponent 1024 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+/tmp/oma_r2_full_kernel.lean:447:4: warning: exponent 4096 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+/tmp/oma_r2_full_kernel.lean:500:8: warning: exponent 2048 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+/tmp/oma_r2_full_kernel.lean:520:8: warning: exponent 8192 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+/tmp/oma_r2_full_kernel.lean:556:4: warning: Try `simp at inRep` instead of `simpa using inRep`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+'OMA.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H3_R1_H3_R1_H1_R2_H2_R2_H2_R1_H2_R2.main' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

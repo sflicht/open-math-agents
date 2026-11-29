@@ -1,0 +1,10 @@
+/tmp/oma_phase_rows10k.lean:21:31: warning: exponent 36028797018963968 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+'dyadic_row_55' depends on axioms: [propext, Quot.sound]
+/tmp/oma_phase_rows10k.lean:27:31: warning: exponent 288230376151711744 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+'dyadic_row_58' depends on axioms: [propext, Quot.sound]
+/tmp/oma_phase_rows10k.lean:33:31: warning: exponent 19342813113834066795298816 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+'dyadic_row_84' depends on axioms: [propext, Quot.sound]
+/tmp/oma_phase_rows10k.lean:39:31: warning: exponent 431359146674410236714672241392314090778194310760649159697657763987456 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+'dyadic_row_228' depends on axioms: [propext, Quot.sound]
+/tmp/oma_phase_rows10k.lean:45:31: warning: exponent 431 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+'dyadic_row_431' depends on axioms: [propext, Quot.sound]

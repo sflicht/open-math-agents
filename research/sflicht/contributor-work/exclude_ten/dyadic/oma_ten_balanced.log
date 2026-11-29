@@ -1,0 +1,11 @@
+'zmod_complete_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'large_prime_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+/tmp/oma_ten_balanced.lean:206:2: warning: Try `simp at hs` instead of `simpa using hs`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+/tmp/oma_ten_balanced.lean:225:55: warning: exponent 1024 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+/tmp/oma_ten_balanced.lean:279:8: warning: exponent 2048 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+/tmp/oma_ten_balanced.lean:299:8: warning: exponent 8192 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+'VerifiedPhases.phase_ten_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VerifiedPhases.phase_eleven_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VerifiedPhases.phase_thirteen_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]

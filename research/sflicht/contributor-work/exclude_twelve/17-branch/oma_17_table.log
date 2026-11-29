@@ -1,0 +1,2 @@
+'OMA.SeventeenComponentFloor.outside_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SeventeenComponentFloor.no_listed_index' depends on axioms: [propext, Classical.choice, Quot.sound]

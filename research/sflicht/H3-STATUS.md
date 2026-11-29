@@ -1,0 +1,3 @@
+# Index-31 verification at migration
+
+The candidate is in `submissions/index-31/proofs/`. It passed the project linter. The exact-support, smooth-budget, and forest components passed independent checks. In a genuine eight-ancestor local kernel replay the helpers elaborated, and the first full run reached the default heartbeat limit in the final wrapper. The archived version increases that limit. Confirm the complete `OMA.solution` audit before submitting. Run the official project checker and continue from the first diagnostic if the combined proof still needs a correction. The package includes a portable ancestor generator under contributor-work/cyclotomic. No upstream PR for this candidate had been opened in this session.

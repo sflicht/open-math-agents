@@ -1,0 +1,36 @@
+/tmp/oma_h3_anc/OMAReductions/R_Erdos1052_erdos_1052_R1_H2_R1_H2_R1_H1_R1.lean:166:22: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/tmp/oma_h3_anc/OMAReductions/R_Erdos1052_erdos_1052_R1_H2_R1_H2_R1_H1_R1.lean:166:74: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/tmp/oma_h3_anc/OMAReductions/R_Erdos1052_erdos_1052_R1_H2_R1_H2_R1_H1_R1.lean:598:22: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/tmp/oma_h3_anc/OMAReductions/R_Erdos1052_erdos_1052_R1_H2_R1_H2_R1_H1_R1.lean:598:74: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/tmp/oma_h3_anc/OMAReductions/R_Erdos1052_erdos_1052_R1_H2_R1_H2_R1_H1_R1.lean:834:24: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/tmp/oma_h3_anc/OMAReductions/R_Erdos1052_erdos_1052_R1_H2_R1_H2_R1_H1_R1.lean:834:76: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/tmp/oma_h3_anc/OMAReductions/R_Erdos1052_erdos_1052_R1_H2_R1_H2_R1_H1_R1.lean:854:22: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/tmp/oma_h3_anc/OMAReductions/R_Erdos1052_erdos_1052_R1_H2_R1_H2_R1_H1_R1.lean:854:74: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/tmp/oma_h3_anc/OMAReductions/R_Erdos1052_erdos_1052_R1_H2_R1_H2_R1_H1_R1.lean:873:22: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/tmp/oma_h3_anc/OMAReductions/R_Erdos1052_erdos_1052_R1_H2_R1_H2_R1_H1_R1.lean:873:74: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/tmp/oma_h3_anc/OMAReductions/R_Erdos1052_erdos_1052_R1_H2_R1_H2_R1_H1_R1.lean:892:22: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/tmp/oma_h3_anc/OMAReductions/R_Erdos1052_erdos_1052_R1_H2_R1_H2_R1_H1_R1.lean:892:74: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`

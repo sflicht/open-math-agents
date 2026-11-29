@@ -1,0 +1,2 @@
+/tmp/oma_binary31_check.lean:454:21: warning: exponent 496 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+'OMA.BinaryPhase31.required_repeated_prime' depends on axioms: [propext, Classical.choice, Quot.sound]

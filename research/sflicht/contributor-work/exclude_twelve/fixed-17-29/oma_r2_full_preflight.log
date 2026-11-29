@@ -1,0 +1,17 @@
+/tmp/oma_r2_full_preflight.lean:225:39: error(lean.unknownIdentifier): Unknown constant `Nat.Coprime.mul`
+/tmp/oma_r2_full_preflight.lean:284:2: warning: Try `simp at hs` instead of `simpa using hs`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+/tmp/oma_r2_full_preflight.lean:303:55: warning: exponent 1024 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+/tmp/oma_r2_full_preflight.lean:340:4: warning: exponent 4096 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+/tmp/oma_r2_full_preflight.lean:393:8: warning: exponent 2048 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+/tmp/oma_r2_full_preflight.lean:413:8: warning: exponent 8192 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+/tmp/oma_r2_full_preflight.lean:449:4: warning: Try `simp at inRep` instead of `simpa using inRep`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+'OMA.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H3_R1_H3_R1_H1_R2_H2_R2_H2_R1_H2_R2.main' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound,
+ OMA.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H3_R1_H3_R1_H1_R2_H2_R2_H2_R1_H2_R2.prime_large_seed,
+ OMA.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H3_R1_H3_R1_H1_R2_H2_R2_H2_R1_H2_R2.prime_twelve_seed]

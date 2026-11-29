@@ -1,0 +1,8 @@
+('reductions/Erdos1052.erdos_1052.R1.lean', True, 'd32512613466869404a92c13482c3df7e30637e52f843218c38d5f8631c901d0')
+('reductions/Erdos1052.erdos_1052.R1.H2.R1.lean', True, '7c7d824d3e16d1aabfba8378f1c9ad49c91321e5cdfcf2f92221226ff99aac9a')
+('reductions/Erdos1052.erdos_1052.R1.H2.R1.H2.R1.lean', True, '6976abc847d992b868eb04c6ec08f8b6918b1959843fa3ba1c9fd1a548ed23ef')
+('reductions/Erdos1052.erdos_1052.R1.H2.R1.H2.R1.H1.R1.lean', True, 'bf25d5c712ed8dee7115eb570e46a89879e9d7288b8ba4aeea1e76425bb392e6')
+('reductions/Erdos1052.erdos_1052.R1.H2.R1.H2.R1.H1.R1.H3.R1.lean', True, '2cadf5ef921b260da61db31882099c806aa6b9feeab82b7913f9490f5d625802')
+('reductions/Erdos1052.erdos_1052.R1.H2.R1.H2.R1.H1.R1.H3.R1.H2.R2.lean', True, 'aef23bd7260067b95ff572b915feb74942cde3ea8b73ada0056a19838bc20162')
+('reductions/Erdos1052.erdos_1052.R1.H2.R1.H2.R1.H1.R1.H3.R1.H2.R2.H1.R1.lean', True, '5d7df3965de86d8eb62556737ab81c11a6ac901414b80d7cb636063d07fcd1c4')
+('reductions/Erdos1052.erdos_1052.R1.H2.R1.H2.R1.H1.R1.H3.R1.H2.R2.H1.R1.H1.R1.lean', True, 'b4947d02f58663dfc47b45ba88c23f7d07fb95e35169fcf1dce977ee9adeb0bc')

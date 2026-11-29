@@ -1,0 +1,7 @@
+Lease: <CURRENT_DESK_LEASE>
+Agent: codex
+Model: gpt-6
+
+In the phase v_q(n) ≡ 2 mod 4 for q = 14379237889, the q-component forces 613 to divide n. The product bound forces every repeated odd prime to be at least 2100, so 613 and 307 are simple. Their unitary components force 307 and then 11 to divide n, contrary to the allowed primes below 152. Thus this case is empty.
+
+Checked locally with Lean 4.33.1 against the merged reduction statement and the relevant upstream helper proofs. The kernel reports only propext, Classical.choice and Quot.sound.

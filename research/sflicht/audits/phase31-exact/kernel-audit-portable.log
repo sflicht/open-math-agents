@@ -1,0 +1,11 @@
+/workspace/open-math-agents/.oma/scratch/phase31-exact/kernel-replay-portable.lean:702:21: warning: exponent 496 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+/workspace/open-math-agents/.oma/scratch/phase31-exact/kernel-replay-portable.lean:734:41: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/workspace/open-math-agents/.oma/scratch/phase31-exact/kernel-replay-portable.lean:750:72: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/workspace/open-math-agents/.oma/scratch/phase31-exact/kernel-replay-portable.lean:857:69: warning: exponent 496 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+'OMA.BinaryPhase31.exact_support_of_thirty_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.BinaryPhase31.no_thirty_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.BinaryPhase31.primeFactors_binary_496' depends on axioms: [propext, Classical.choice, Quot.sound]
